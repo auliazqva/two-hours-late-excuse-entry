@@ -1,8 +1,10 @@
 # Two Hours Late, One Perfect Excuse
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
-[![GitHub](https://img.shields.io/badge/GitHub-auliazqva%2Ftwo--hours--late--excuse--entry-black)](https://github.com/auliazqva/two-hours-late-excuse-entry)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![make.fun bounty](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/auliazqva/two-hours-late-excuse-entry/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/auliazqva/two-hours-late-excuse-entry/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+
+
 
 Entry for the make.fun bounty **"Two Hours Late, One Perfect Excuse"**
 (slug: `u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3`):
